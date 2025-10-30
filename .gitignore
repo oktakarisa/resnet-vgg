@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Env
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large datasets - exclude images, keep structure
+data/raw/train/images/*.png
+data/raw/train/masks/*.png
+data/raw/test/images/*.png
+
+# Keep structure
+!data/raw/train/images/.gitkeep
+!data/raw/train/masks/.gitkeep
+!data/raw/test/images/.gitkeep
+
+# Model weights (large)
+models/*.keras
+models/*.h5
+models/*.hdf5
+
+# Archives
+*.zip
+*.tar.gz
+*.7z
+
+# Temp
+*.tmp
+*.bak
+output.log
+extracted_comments.txt
